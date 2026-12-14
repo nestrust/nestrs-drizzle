@@ -1,6 +1,6 @@
 [package]
 name = "nestrs-drizzle"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.90"
 license = "MIT"
@@ -12,5 +12,5 @@ name = "nest_drizzle"
 path = "index.rs"
 
 [dependencies]
-nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.0" }
+nest-core = { package = "nestrs-nest", path = "../nestrs-nest/packages/core", version = "0.2.2" }
 nest-store-kit = { package = "nestrs-store-kit", path = "../nestrs-store-kit", version = "0.1.0" }
